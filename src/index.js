@@ -1,5 +1,5 @@
-//Theodore Naes 5/19/2026
-// This application prints "Hello, World!" and the numbers 0 to 9
+//Theodore Naes - 5/19/2026
+// This application prints "Hello, World!" and the numbers 0 to 9, along with their squares
 
 console.log("Hello world!");
 
